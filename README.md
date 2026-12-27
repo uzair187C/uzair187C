@@ -7,7 +7,9 @@ I'm Uzair, CTO at [Pak Debate Forum](https://pakdebateforum.com), where I design
 ### Open source
 
 <!-- pull-requests:start -->
-- **meshery/meshery.io**: [\[Blog\] Fix the catalog search links in the Workspaces post](https://github.com/meshery/meshery.io/pull/3596) (merged), [2 more](https://github.com/search?type=pullrequests&q=author%3Auzair187C+type%3Apr+repo%3Ameshery%2Fmeshery.io)
+- **meshery/meshery.io**: [\[Blog\] Show the title on blog posts](https://github.com/meshery/meshery.io/pull/3613) (merged), [8 more](https://github.com/search?type=pullrequests&q=author%3Auzair187C+type%3Apr+repo%3Ameshery%2Fmeshery.io)
+- **lvgl/lvgl**: [fix(arc): fix division by zero when dragging an arc with a single-value range](https://github.com/lvgl/lvgl/pull/11325) (open), [4 more](https://github.com/search?type=pullrequests&q=author%3Auzair187C+type%3Apr+repo%3Alvgl%2Flvgl)
+- **neuml/txtai**: [Return error messages from the bash agent tool](https://github.com/neuml/txtai/pull/2095) (open)
 - **prisma/prisma-engines**: [fix(quaint): cast CHAR parameters on SQL Server](https://github.com/prisma/prisma-engines/pull/5884) (open)
 - **stoplightio/spectral**: [feat(formatters): show the path in GitHub Actions output](https://github.com/stoplightio/spectral/pull/3153) (open)
 - **prisma/orm**: [fix(internals): report empty schema folders instead of crashing](https://github.com/prisma/orm/pull/31713) (open)
