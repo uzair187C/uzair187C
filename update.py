@@ -26,22 +26,34 @@ def search(state):
     return body["items"]
 
 
-def build_list(merged, still_open):
+def by_project(pulls):
     projects = {}
-    for state, pulls in (("merged", merged), ("open", still_open)):
-        for pull in pulls:
-            name = pull["repository_url"].split("/repos/")[1]
-            projects.setdefault(name, []).append((state, pull))
+    for pull in pulls:
+        projects.setdefault(pull["repository_url"].split("/repos/")[1], []).append(pull)
+    return sorted(projects.items(), key=lambda item: -len(item[1]))
+
+
+def search_link(name, state):
+    query = urllib.parse.quote_plus(f"author:{LOGIN} is:pr is:{state} repo:{name}")
+    return f"https://github.com/search?type=pullrequests&q={query}"
+
+
+def build_list(merged, still_open):
     lines = []
-    for name, pulls in projects.items():
-        state, pull = pulls[0]
-        title = re.sub(r"([\\`*_\[\]<>])", r"\\\1", pull["title"])
-        line = f"- **{name}**: [{title}]({pull['html_url']}) ({state})"
-        if len(pulls) > 1:
-            query = urllib.parse.quote_plus(f"author:{LOGIN} type:pr repo:{name}")
-            line += f", [{len(pulls) - 1} more](https://github.com/search?type=pullrequests&q={query})"
-        lines.append(line)
-    return "\n".join(lines)
+    for name, pulls in by_project(merged):
+        latest = max(pulls, key=lambda pull: pull["closed_at"])
+        title = re.sub(r"([\\`*_\[\]<>])", r"\\\1", latest["title"])
+        lines.append(
+            f"- **{name}**: [{len(pulls)} merged]({search_link(name, 'merged')}), "
+            f"latest [{title}]({latest['html_url']})"
+        )
+    waiting = []
+    for name, pulls in by_project(still_open):
+        count = f" ({len(pulls)})" if len(pulls) > 1 else ""
+        waiting.append(f"[{name}]({search_link(name, 'open')}){count}")
+    if waiting:
+        lines += ["", "In review: " + ", ".join(waiting)]
+    return "\n".join(lines).strip()
 
 
 def main():

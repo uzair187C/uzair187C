@@ -7,22 +7,16 @@ I'm Uzair, CTO at [Pak Debate Forum](https://pakdebateforum.com), where I design
 ### Open source
 
 <!-- pull-requests:start -->
-- **meshery/meshery.io**: [\[Blog\] Show the title on blog posts](https://github.com/meshery/meshery.io/pull/3613) (merged), [8 more](https://github.com/search?type=pullrequests&q=author%3Auzair187C+type%3Apr+repo%3Ameshery%2Fmeshery.io)
-- **prisma/orm**: [fix(adapter-mssql): send ASCII values for CHAR columns as VARCHAR](https://github.com/prisma/orm/pull/31743) (open), [1 more](https://github.com/search?type=pullrequests&q=author%3Auzair187C+type%3Apr+repo%3Aprisma%2Form)
-- **HKUDS/LightRAG**: [fix(docx/omml): keep a norm written with U+2225 as double bars](https://github.com/HKUDS/LightRAG/pull/5681) (open)
-- **meshery/meshsync**: [\[MeshSync\] Publish deletes that happen during a resync](https://github.com/meshery/meshsync/pull/850) (open)
-- **lvgl/lvgl**: [fix(arc): fix division by zero when dragging an arc with a single-value range](https://github.com/lvgl/lvgl/pull/11325) (open), [4 more](https://github.com/search?type=pullrequests&q=author%3Auzair187C+type%3Apr+repo%3Alvgl%2Flvgl)
-- **neuml/txtai**: [Return error messages from the bash agent tool](https://github.com/neuml/txtai/pull/2095) (open)
-- **stoplightio/spectral**: [feat(formatters): show the path in GitHub Actions output](https://github.com/stoplightio/spectral/pull/3153) (open)
-- **primer/react**: [fix(Pagination): keep even spacing in right-to-left layouts](https://github.com/primer/react/pull/9286) (open), [3 more](https://github.com/search?type=pullrequests&q=author%3Auzair187C+type%3Apr+repo%3Aprimer%2Freact)
-- **nocodb/nocodb**: [feat: show SQLite trigger error messages](https://github.com/nocodb/nocodb/pull/15381) (open)
-- **supabase/supabase**: [fix(studio): don't flag INSERT INTO after a CTE as creating a table](https://github.com/supabase/supabase/pull/55881) (open)
+- **meshery/meshery.io**: [6 merged](https://github.com/search?type=pullrequests&q=author%3Auzair187C+is%3Apr+is%3Amerged+repo%3Ameshery%2Fmeshery.io), latest [\[Extensions\] Use each extension's own name and description in page metadata](https://github.com/meshery/meshery.io/pull/3610)
+
+In review: [lvgl/lvgl](https://github.com/search?type=pullrequests&q=author%3Auzair187C+is%3Apr+is%3Aopen+repo%3Alvgl%2Flvgl) (5), [meshery/meshery.io](https://github.com/search?type=pullrequests&q=author%3Auzair187C+is%3Apr+is%3Aopen+repo%3Ameshery%2Fmeshery.io) (4), [primer/react](https://github.com/search?type=pullrequests&q=author%3Auzair187C+is%3Apr+is%3Aopen+repo%3Aprimer%2Freact) (4), [prisma/orm](https://github.com/search?type=pullrequests&q=author%3Auzair187C+is%3Apr+is%3Aopen+repo%3Aprisma%2Form) (2), [HKUDS/LightRAG](https://github.com/search?type=pullrequests&q=author%3Auzair187C+is%3Apr+is%3Aopen+repo%3AHKUDS%2FLightRAG), [meshery/meshsync](https://github.com/search?type=pullrequests&q=author%3Auzair187C+is%3Apr+is%3Aopen+repo%3Ameshery%2Fmeshsync), [neuml/txtai](https://github.com/search?type=pullrequests&q=author%3Auzair187C+is%3Apr+is%3Aopen+repo%3Aneuml%2Ftxtai), [stoplightio/spectral](https://github.com/search?type=pullrequests&q=author%3Auzair187C+is%3Apr+is%3Aopen+repo%3Astoplightio%2Fspectral), [nocodb/nocodb](https://github.com/search?type=pullrequests&q=author%3Auzair187C+is%3Apr+is%3Aopen+repo%3Anocodb%2Fnocodb), [supabase/supabase](https://github.com/search?type=pullrequests&q=author%3Auzair187C+is%3Apr+is%3Aopen+repo%3Asupabase%2Fsupabase)
 <!-- pull-requests:end -->
 
 ### Projects
 
 | Project | What it does | Built with |
 | --- | --- | --- |
+| **[SceneDub.ai](https://github.com/uzair187C/ScenedubAI)**<br>[Hear the concept demo](https://scenedub-ai.web.app) | Video dubbing that gives each character a fitting voice and keeps the rest of the sound. In development. | Three.js, Firebase, Supabase |
 | **[RabbitaAI](https://github.com/uzair187C/RabbitaAI)**<br>[Try the demo](https://rabbita-ai.web.app) | Ask for a plumber or a haircut in your own words. It finds places nearby and handles the booking messages. | React, Express, MongoDB, Gemini |
 | **[Duet](https://github.com/uzair187C/LivTrans)**<br>[Try it](https://duet-translator-551419406002.us-central1.run.app) | Live voice translation between English and Spanish that keeps regional slang. | Node.js, AssemblyAI, Gemini, ElevenLabs |
 | **[Pak Debate Forum](https://github.com/uzair187C/pakdebateforum)**<br>[Visit the site](https://pakdebateforum.com) | Events, training and registration for a debate organisation. | Cloudflare Workers and D1 |
